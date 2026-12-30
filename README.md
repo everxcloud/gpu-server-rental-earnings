@@ -25,6 +25,8 @@ Renter prices are the Marketplace prices per GPU-hour in the [public price feed]
 
 Prices move: on the same feed, the RTX PRO 6000 Marketplace listing also exists as an interruptible offer from $1.08 per hour, and slices of it (MIG 1g.24gb) from $0.45. If your card is in demand mostly as slices, run the script with `--price` set to what you see.
 
+Own a card that is not in the table? The same feed lists the [A100 SXM 40GB](https://everxcloud.ai/en/gpu/a100-sxm-40gb?utm_source=github&utm_medium=parasite&utm_campaign=ps-louer-son-gpu) on the Marketplace from $0.88 per GPU-hour (read 30 Dec 2026, 09:10 UTC). `--gpu` only knows the four cards above, so run `python earnings.py --gpu "H100 PCIe" --price 0.88`: the H100 PCIe is rated 350 W against 400 W for the A100 SXM, so the electricity line comes out slightly low.
+
 ## Results: one GPU, $0.15 per kWh, 25 % example fee
 
 Each cell reads **after fee / electricity / profit**, in USD per month (730 hours). Electricity counts full board power while rented and 60 W idle otherwise.
